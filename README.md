@@ -34,6 +34,4 @@ Sources from the revised pitch include [Rabbani 2023, Table 4](https://doi.org/1
 ## Competition compliance and credits
 Round 1 uses HTML, CSS, local assets and presentation-only JavaScript. Amounts use fixed sample price rows. No backend, database/schema, real authentication, collection, analytics, payments, or AI implementation. Backend, database, external API and model work belongs in the permitted build phase beginning 11 December 2026 at noon Bangladesh time. OpenAI Codex assisted with interface code, copy, fictional records and QA. The limited-profile portrait is cropped from the supplied AI-generated workflow image and labelled in the interface. Other visual elements are interface primitives and local CSS artwork. Browser QA uses Playwright with installed Chrome and Edge outside the deploy package. Code license: MIT, see LICENSE.
 
-## Deploy to the existing Netlify project
-Publish this folder at root with no build command. Keep the existing site/project. For Git-linked deployment use the existing production branch. For manual deployment extract the deploy ZIP and drag the folder containing index.html into the existing project's Deploys area. See [বাংলা নির্দেশিকা](DEPLOYMENT_GUIDE.md).
 
